@@ -1,0 +1,32 @@
+# Папки сборки Visual Studio
+Debug/
+Release/
+x64/
+x86/
+
+# Скрытая папка настроек Visual Studio
+.vs/
+
+# Файлы, которые создаются при компиляции
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+*.dll
+
+# Пользовательские настройки 
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+
+# Прочий мусор
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
